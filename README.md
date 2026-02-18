@@ -44,6 +44,11 @@ It enables secure Google authentication, private user-level data isolation, and 
 - **Environment variables** securely configured in the production environment.
 - **Google OAuth** callback URL configured specifically for the production domain.
 
+## 🧠 Challenges & Lessons Learned
+
+During the development of FinalMark, I focused on implementing a robust authentication system and real-time data sync. One challenge was ensuring Row Level Security (RLS) correctly isolated user data while maintaining instant updates across clients.
+
+
 ## 📦 Live Demo
 
 [(Add your Vercel URL here)](https://finalmark-seven.vercel.app/)
