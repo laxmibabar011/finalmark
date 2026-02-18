@@ -1,36 +1,68 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FinalMark
 
-## Getting Started
+**The last bookmark app you'll need.**
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+FinalMark is a modern, real-time bookmark manager built using **Next.js (App Router)** and **Supabase**. 
+It enables secure Google authentication, private user-level data isolation, and real-time synchronization across browser tabs.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- 🔐 **Google OAuth Authentication** – Secure and seamless login experience.
+- 🗂 **Private bookmarks** – Row Level Security (RLS) ensures only you see your data.
+- ⚡ **Real-time Sync** – Updates reflect instantly across multiple tabs and devices.
+- ➕ **Add bookmarks** – Quickly save and organize your web links.
+- ❌ **Delete bookmarks** – Easily remove bookmarks you no longer need.
+- 🌙 **Modern Dark UI** – Sleek glassmorphism design using Tailwind CSS.
+- 🚀 **Deployed on Vercel** – High-performance global hosting.
 
-## Learn More
+## 🏗 Architecture
 
-To learn more about Next.js, take a look at the following resources:
+### Frontend
+- **Next.js (App Router)** – Modern React framework for the web.
+- **Tailwind CSS** – Utility-first CSS framework for clean, custom UI.
+- **Supabase JS Client** – Real-time data and authentication.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Backend
+- **Supabase (PostgreSQL)** – Robust database with built-in API.
+- **Row Level Security (RLS)** – Database-level access control.
+- **Realtime Subscriptions** – Instant UI updates via Postgres changes.
+- **Google OAuth Provider** – Integrated social authentication.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔐 Security
 
-## Deploy on Vercel
+- **RLS enabled** on `bookmarks` table to prevent unauthorized data access.
+- **Policies** strictly restrict CRUD operations to the authenticated owner of the record.
+- **Environment Safety** – Supabase anon peak used for client operations; sensitive service keys are never exposed.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🌍 Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Hosted on Vercel** – Seamless CI/CD integration.
+- **Environment variables** securely configured in the production environment.
+- **Google OAuth** callback URL configured specifically for the production domain.
+
+## 📦 Live Demo
+
+[(Add your Vercel URL here)](https://finalmark-seven.vercel.app/)
+
+---
+
+### 🛠 Local Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/laxmibabar011/finalmark.git
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Set up Environment Variables:**
+   Create a `.env.local` file with your Supabase credentials.
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
